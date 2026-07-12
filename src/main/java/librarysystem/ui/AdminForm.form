@@ -1,0 +1,199 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<Form version="1.3" maxVersion="1.9" type="org.netbeans.modules.form.forminfo.JFrameFormInfo">
+  <Properties>
+    <Property name="defaultCloseOperation" type="int" value="3"/>
+  </Properties>
+  <SyntheticProperties>
+    <SyntheticProperty name="formSizePolicy" type="int" value="1"/>
+    <SyntheticProperty name="generateCenter" type="boolean" value="false"/>
+  </SyntheticProperties>
+  <AuxValues>
+    <AuxValue name="FormSettings_autoResourcing" type="java.lang.Integer" value="0"/>
+    <AuxValue name="FormSettings_autoSetComponentName" type="java.lang.Boolean" value="false"/>
+    <AuxValue name="FormSettings_generateFQN" type="java.lang.Boolean" value="true"/>
+    <AuxValue name="FormSettings_generateMnemonicsCode" type="java.lang.Boolean" value="false"/>
+    <AuxValue name="FormSettings_i18nAutoMode" type="java.lang.Boolean" value="false"/>
+    <AuxValue name="FormSettings_layoutCodeTarget" type="java.lang.Integer" value="1"/>
+    <AuxValue name="FormSettings_listenerGenerationStyle" type="java.lang.Integer" value="3"/>
+    <AuxValue name="FormSettings_variablesLocal" type="java.lang.Boolean" value="false"/>
+    <AuxValue name="FormSettings_variablesModifier" type="java.lang.Integer" value="2"/>
+  </AuxValues>
+  <Layout>
+    <DimensionLayout dim="0">
+      <Group type="103" groupAlignment="0" attributes="0">
+        <Group type="102" alignment="0" attributes="0">
+          <Group type="103" groupAlignment="0" attributes="0">
+            <Group type="102" alignment="0" attributes="0">
+              <Group type="103" groupAlignment="0" attributes="0">
+                <Component id="lblUserList" alignment="0" min="-2" max="-2" attributes="0"/>
+                <Component id="spUsers" alignment="0" min="-2" pref="400" max="-2" attributes="0"/>
+                <Group type="102" alignment="0" attributes="0">
+                  <Group type="103" groupAlignment="0" attributes="0">
+                    <Component id="lblUserName" min="-2" max="-2" attributes="0"/>
+                    <Component id="lblPassword" min="-2" max="-2" attributes="0"/>
+                    <Component id="lblRole" min="-2" max="-2" attributes="0"/>
+                  </Group>
+                  <Group type="103" groupAlignment="0" attributes="0">
+                    <Component id="txtNewUserName" min="-2" pref="100" max="-2" attributes="0"/>
+                    <Component id="txtNewPassword" min="-2" pref="100" max="-2" attributes="0"/>
+                    <Component id="cmbRole" min="-2" pref="100" max="-2" attributes="0"/>
+                  </Group>
+                </Group>
+                <Component id="btnRegisterUser" alignment="0" min="-2" max="-2" attributes="0"/>
+              </Group>
+            </Group>
+            <Group type="102" alignment="0" attributes="0">
+              <Group type="103" groupAlignment="0" attributes="0">
+                <Component id="lblBookList" alignment="0" min="-2" max="-2" attributes="0"/>
+                <Component id="spBooks" alignment="0" min="-2" pref="400" max="-2" attributes="0"/>
+                <Group type="102" alignment="0" attributes="0">
+                  <Group type="103" groupAlignment="0" attributes="0">
+                    <Component id="lblBookName" min="-2" max="-2" attributes="0"/>
+                    <Component id="lblAuthor" min="-2" max="-2" attributes="0"/>
+                    <Component id="lblPublishDate" min="-2" max="-2" attributes="0"/>
+                  </Group>
+                  <Group type="103" groupAlignment="0" attributes="0">
+                    <Component id="txtNewBookName" min="-2" pref="100" max="-2" attributes="0"/>
+                    <Component id="txtNewAuthorName" min="-2" pref="100" max="-2" attributes="0"/>
+                    <Component id="txtNewPublishDate" min="-2" pref="100" max="-2" attributes="0"/>
+                  </Group>
+                </Group>
+                <Component id="btnRegisterBook" alignment="0" min="-2" max="-2" attributes="0"/>
+              </Group>
+            </Group>
+          </Group>
+        </Group>
+      </Group>
+    </DimensionLayout>
+    <DimensionLayout dim="1">
+      <Group type="103" groupAlignment="0" attributes="0">
+        <Group type="102" alignment="0" attributes="0">
+          <Group type="103" groupAlignment="0" attributes="0">
+            <Group type="102" alignment="0" attributes="0">
+              <Component id="lblUserList" min="-2" max="-2" attributes="0"/>
+              <Component id="spUsers" min="-2" pref="200" max="-2" attributes="0"/>
+              <Group type="103" groupAlignment="3" attributes="0">
+                <Component id="lblUserName" alignment="3" min="-2" max="-2" attributes="0"/>
+                <Component id="txtNewUserName" alignment="3" min="-2" max="-2" attributes="0"/>
+              </Group>
+              <Group type="103" groupAlignment="3" attributes="0">
+                <Component id="lblPassword" alignment="3" min="-2" max="-2" attributes="0"/>
+                <Component id="txtNewPassword" alignment="3" min="-2" max="-2" attributes="0"/>
+              </Group>
+              <Group type="103" groupAlignment="3" attributes="0">
+                <Component id="lblRole" alignment="3" min="-2" max="-2" attributes="0"/>
+                <Component id="cmbRole" alignment="3" min="-2" max="-2" attributes="0"/>
+              </Group>
+              <Component id="btnRegisterUser" min="-2" max="-2" attributes="0"/>
+            </Group>
+            <Group type="102" alignment="0" attributes="0">
+              <Component id="lblBookList" min="-2" max="-2" attributes="0"/>
+              <Component id="spBooks" min="-2" pref="200" max="-2" attributes="0"/>
+              <Group type="103" groupAlignment="3" attributes="0">
+                <Component id="lblBookName" alignment="3" min="-2" max="-2" attributes="0"/>
+                <Component id="txtNewBookName" alignment="3" min="-2" max="-2" attributes="0"/>
+              </Group>
+              <Group type="103" groupAlignment="3" attributes="0">
+                <Component id="lblAuthor" alignment="3" min="-2" max="-2" attributes="0"/>
+                <Component id="txtNewAuthorName" alignment="3" min="-2" max="-2" attributes="0"/>
+              </Group>
+              <Group type="103" groupAlignment="3" attributes="0">
+                <Component id="lblPublishDate" alignment="3" min="-2" max="-2" attributes="0"/>
+                <Component id="txtNewPublishDate" alignment="3" min="-2" max="-2" attributes="0"/>
+              </Group>
+              <Component id="btnRegisterBook" min="-2" max="-2" attributes="0"/>
+            </Group>
+          </Group>
+        </Group>
+      </Group>
+    </DimensionLayout>
+  </Layout>
+  <SubComponents>
+    <Component class="javax.swing.JLabel" name="lblUserList">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="ユーザー一覧"/>
+      </Properties>
+    </Component>
+    <Container class="javax.swing.JScrollPane" name="spUsers">
+      <SubComponents>
+        <Component class="javax.swing.JTable" name="tblUsers">
+        </Component>
+      </SubComponents>
+    </Container>
+    <Component class="javax.swing.JLabel" name="lblUserName">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="ユーザー名"/>
+      </Properties>
+    </Component>
+    <Component class="javax.swing.JTextField" name="txtNewUserName">
+    </Component>
+    <Component class="javax.swing.JLabel" name="lblPassword">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="パスワード"/>
+      </Properties>
+    </Component>
+    <Component class="javax.swing.JTextField" name="txtNewPassword">
+    </Component>
+    <Component class="javax.swing.JLabel" name="lblRole">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="権限"/>
+      </Properties>
+    </Component>
+    <Component class="javax.swing.JComboBox" name="cmbRole">
+      <Properties>
+        <Property name="model" type="javax.swing.DefaultComboBoxModel" editor="org.netbeans.modules.form.editors.ComboBoxModelEditor">
+          <StringOption value="管理者"/>
+          <StringOption value="一般ユーザー"/>
+        </Property>
+      </Properties>
+    </Component>
+    <Component class="javax.swing.JButton" name="btnRegisterUser">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="ユーザー登録"/>
+      </Properties>
+      <Events>
+        <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="btnRegisterUserActionPerformed"/>
+      </Events>
+    </Component>
+    <Component class="javax.swing.JLabel" name="lblBookList">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="図書一覧"/>
+      </Properties>
+    </Component>
+    <Container class="javax.swing.JScrollPane" name="spBooks">
+      <SubComponents>
+        <Component class="javax.swing.JTable" name="tblBooks">
+        </Component>
+      </SubComponents>
+    </Container>
+    <Component class="javax.swing.JLabel" name="lblBookName">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="図書名"/>
+      </Properties>
+    </Component>
+    <Component class="javax.swing.JTextField" name="txtNewBookName">
+    </Component>
+    <Component class="javax.swing.JLabel" name="lblAuthor">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="作家名"/>
+      </Properties>
+    </Component>
+    <Component class="javax.swing.JTextField" name="txtNewAuthorName">
+    </Component>
+    <Component class="javax.swing.JLabel" name="lblPublishDate">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="出版年月日"/>
+      </Properties>
+    </Component>
+    <Component class="javax.swing.JTextField" name="txtNewPublishDate">
+    </Component>
+    <Component class="javax.swing.JButton" name="btnRegisterBook">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="図書登録"/>
+      </Properties>
+      <Events>
+        <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="btnRegisterBookActionPerformed"/>
+      </Events>
+    </Component>
+  </SubComponents>
+</Form>
